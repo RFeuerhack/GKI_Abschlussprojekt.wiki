@@ -1,7 +1,7 @@
-# Einleitung
+## Einleitung
 
-# Erklärung der Ideen
+## Erklärung der Ideen
 
-# Evaluierung
+## Evaluierung
 
-# Fazit
+## Fazit
