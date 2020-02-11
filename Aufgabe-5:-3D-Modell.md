@@ -1,3 +1,5 @@
+> **Aufgabe 5 (3D-Modell).** Erweitern Sie die vorherige Aufgabe so, das ausmehreren Bildern eines Rainbow Ball Cubes/Zauberw ̈urfel ein 3D-Modellberechnet und abgespeichert wird. Stellen Sie das 3D-Modell passend dar. Hinweis:Sie brauchen Bilder, wo mehrere Seiten eines Objektes gleichzeitigzu sehen sind.
+
 ## Einleitung
 
 Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig dass wir in diesem Projektteil ein möglichst schönes Ergebnis erzielen wollen. Um dies umzusetzen haben wir uns verschiedene Möglichkeiten angeschaut und ausprobiert. Die als JSON-Objekt geparsten Werte der Objekterkennung konnten einfach als python dictionary angelegt werden, weswegen wir eine python Anwendung zur Erstellung des Modells benötigten. 
