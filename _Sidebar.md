@@ -4,7 +4,7 @@
 
 # Aufgaben
 
-* [1: Objekt-Erkennung]()
+* [1: Objekt-Erkennung](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/1:-Objekt-Erkennung)
 * [2: Lösung nachvollziehen]()
 * [3: Muster erstellen]()
 * [4: Objekterkennung]()
