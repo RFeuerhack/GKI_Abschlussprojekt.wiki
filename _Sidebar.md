@@ -12,4 +12,4 @@
 
 # Bonusaufgabe
 
-* [8: Rainbow Ball lösen]()
+* [8: Rainbow Ball lösen](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Aufgabe-8:-Rainbow-Ball-l%C3%B6sen)
