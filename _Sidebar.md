@@ -1,6 +1,6 @@
 ![](https://github.com/JannikWinter/SWT-P_SS_19_Social/blob/master/wiki/images/thm_logo.png)
 
-* Hauptseite
+* [Hauptseite]()
 
 # Aufgaben
 
@@ -12,4 +12,4 @@
 
 # Bonusaufgabe
 
-* [8: Rainbow Ball lösen]()
+* [8: Rainbow Ball Cube lösen]()
