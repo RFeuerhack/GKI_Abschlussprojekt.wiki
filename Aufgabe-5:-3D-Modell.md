@@ -15,6 +15,9 @@ Bei der 3D-Modellierung wurden wir vor eine Herausforderung gestellt. Wie könne
 In Blender konnten wir für die Modellierung der geometrischen Körper die gleichen mathematischen Formeln und Koordinaten wie bei der pygame Variante nutzen, was uns einige anfängliche Arbeit ersparte. Ebenfalls vereinfachte die Blender Software durch schon vorgefertigte Formen wie Kugeln und Ringen die weitere Arbeit an den Modellen. Des weiteren war es von Vorteil, dass Blender die sogenannte Blender-Python-API besitzt. Mit Hilfe dieser war es uns dann möglich die Einzelnen Objekte mit einem Pythonscript zu verändern, verschieben und zu färben.
 
 ## Nutzung
+
+Um die 3D-Modelle nun erstellen zu lassen muss man lediglich die jeweilige Blenderdatei (Rubix.blend für den Zauberwürfel und Rainball.blend für den Rainbowball) in Blender öffnen und den JSON-String in das "colordic" im Script auf der rechten Seite eingefügt werden. Nun muss nur das Script ausgeführt werden (Alt + P) und das 3D-Modell auf der linken Seite ist entsprechend gefärbt.
+
 ## Evaluierung
 
 
