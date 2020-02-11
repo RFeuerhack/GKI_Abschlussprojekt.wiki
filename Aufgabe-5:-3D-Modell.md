@@ -1,4 +1,4 @@
-> **Aufgabe 5 (3D-Modell).** Erweitern Sie die vorherige Aufgabe so, das ausmehreren Bildern eines Rainbow Ball Cubes/Zauberw ̈urfel ein 3D-Modellberechnet und abgespeichert wird. Stellen Sie das 3D-Modell passend dar. *Hinweis:* Sie brauchen Bilder, wo mehrere Seiten eines Objektes gleichzeitigzu sehen sind.
+> **Aufgabe 5 (3D-Modell).** Erweitern Sie die vorherige Aufgabe so, das ausmehreren Bildern eines Rainbow Ball Cubes/Zauberwürfel ein 3D-Modellberechnet und abgespeichert wird. Stellen Sie das 3D-Modell passend dar. *Hinweis:* Sie brauchen Bilder, wo mehrere Seiten eines Objektes gleichzeitigzu sehen sind.
 
 ## Einleitung
 
