@@ -1,3 +1,5 @@
+![](https://github.com/JannikWinter/SWT-P_SS_19_Social/blob/master/wiki/images/thm_logo.png)
+
 # Aufgaben
 
 * [1: Objekt-Erkennung]()
