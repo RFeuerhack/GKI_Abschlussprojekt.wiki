@@ -20,7 +20,7 @@ Um die 3D-Modelle nun erstellen zu lassen muss man lediglich die jeweilige Blend
 
 ## Evaluierung
 
-Die anfängliche Nutzung von pygame hat einige Zeit gekostet und war somit ein kleinerer Rückschlag. Dennoch konnten die mathematischen Koordinaten für den Dodekaeder übernommen werden.
+Die anfängliche Nutzung von pygame hat einige Zeit gekostet und war somit ein kleinerer Rückschlag. Dennoch konnten die mathematischen Koordinaten für den Dodekaeder übernommen werden.`br`
 Die Nutzung von Blender gestaltete sich zunächt als schwierig, da wir noch nie mit dieser Software gearbeitet haben und zugehörige Dokumentation nicht sehr Einsteigerfreundlich ist. Dennoch denken wir dass dies der richtige Schritt war um das bestmögliche Ergebnis der 3D-Modellierung zu erzielen, denn sobald man sich in Blender eingearbeitet hat lässt sich sehr effizient mit der Software arbeiten.
 
 ## Fazit
