@@ -12,9 +12,12 @@ Bei der 3D-Modellierung wurden wir vor eine Herausforderung gestellt. Wie könne
 
 ### Die Blender Software
 
-In Blender konnten wir für die Modellierung der geometrischen Körper die gleichen mathematischen Formeln und Koordinaten wie bei der pygame Variante nutzen, was uns einige anfängliche Arbeit ersparte. Ebenfalls vereinfachte die Blender Software durch schon vorgefertigte Formen wie Kugeln und Torus-Objekte die weitere Arbeit an den Modellen. 
+In Blender konnten wir für die Modellierung der geometrischen Körper die gleichen mathematischen Formeln und Koordinaten wie bei der pygame Variante nutzen, was uns einige anfängliche Arbeit ersparte. Ebenfalls vereinfachte die Blender Software durch schon vorgefertigte Formen wie Kugeln und Ringen die weitere Arbeit an den Modellen. Des weiteren war es von Vorteil, dass Blender die sogenannte Blender-Python-API besitzt. Mit Hilfe dieser war es uns dann möglich die Einzelnen Objekte mit einem Pythonscript zu verändern, verschieben und zu färben.
 
+## Nutzung
 ## Evaluierung
+
+
 
 ## Fazit
 
