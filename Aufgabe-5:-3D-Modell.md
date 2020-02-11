@@ -1,6 +1,6 @@
 ## Einleitung
 
-Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig dass wir in diesem Projektteil ein möglichst schönes Ergebnis erzielen wollen. Um dies umzusetzen haben wir uns verschiedene Möglichkeiten angeschaut und ausprobiert.
+Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig dass wir in diesem Projektteil ein möglichst schönes Ergebnis erzielen wollen. Um dies umzusetzen haben wir uns verschiedene Möglichkeiten angeschaut und ausprobiert. Die als JSON-Objekt geparsten Werte der Objekterkennung konnten einfach als python dictionary angelegt werden, weswegen wir eine python Anwendung zur Erstellung des Modells benötigten. 
 
 ## Erklärung der Ideen
 
