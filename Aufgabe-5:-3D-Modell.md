@@ -1,5 +1,7 @@
 ## Einleitung
 
+
+
 ## Erklärung der Ideen
 
 ### Erste Ansätze mit pygame
