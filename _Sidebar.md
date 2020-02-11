@@ -12,4 +12,4 @@
 
 # Bonusaufgabe
 
-* [8: Rainbow Ball Cube lösen]()
+* [8: Rainbow Ball lösen]()
