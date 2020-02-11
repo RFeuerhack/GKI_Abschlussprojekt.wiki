@@ -1,3 +1,5 @@
+> **Aufgabe 3 (Muster erstellen).** Erstellen Sie viele Bilder von einem Zauberwürfel und einem Rainbow Ball Cube und markieren Sie diese beiden Objekte auf den Bildern mit einem passenden Label.
+
 ## Einleitung
 
 In unserem Projekt haben wir uns für drei verschiedene Modelle für die Object-Detection entschieden, dabei handelt es sich um ein je ein Neuronales Netz, welches mithilfe von Trainingsdaten verschiedene Objekte erkennen soll. 
