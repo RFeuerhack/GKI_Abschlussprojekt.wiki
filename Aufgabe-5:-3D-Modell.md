@@ -16,11 +16,12 @@ In Blender konnten wir für die Modellierung der geometrischen Körper die gleic
 
 ## Nutzung
 
-Um die 3D-Modelle nun erstellen zu lassen muss man lediglich die jeweilige Blenderdatei (Rubix.blend für den Zauberwürfel und Rainball.blend für den Rainbowball) in Blender öffnen und den JSON-String in das "colordic" im Script auf der rechten Seite eingefügt werden. Nun muss nur das Script ausgeführt werden (Alt + P) und das 3D-Modell auf der linken Seite ist entsprechend gefärbt.
+Um die 3D-Modelle nun erstellen zu lassen muss man lediglich die jeweilige Blenderdatei (Rubix.blend für den Zauberwürfel bzw. Rainball.blend für den Rainbowball) in Blender öffnen und den JSON-String in das "colordic" im Script auf der rechten Seite eingefügt werden. Nun muss nur das Script ausgeführt werden (Alt + P) und das 3D-Modell auf der linken Seite ist entsprechend gefärbt.
 
 ## Evaluierung
 
-
+Die anfängliche Nutzung von pygame hat einige Zeit gekostet und war somit ein kleinerer Rückschlag. Dennoch konnten die mathematischen Koordinaten für den Dodekaeder übernommen werden.
+Die Nutzung von Blender gestaltete sich zunächt als schwierig, da wir noch nie mit dieser Software gearbeitet haben und zugehörige Dokumentation nicht sehr Einsteigerfreundlich ist. 
 
 ## Fazit
 
