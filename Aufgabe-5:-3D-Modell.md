@@ -25,3 +25,4 @@ Die Nutzung von Blender gestaltete sich zunächt als schwierig, da wir noch nie 
 
 ## Fazit
 
+Abschließend waren wir sehr zufrieden mit den Ergebnissen unserer Arbeit. Die anfänglichen Schwierigkeiten das 3D-Modell mit hilfe vom python package "pygame" zu realisieren als auch die ersten Hürden Blender zu nutzen konnten relativ schnell überwunden werden und haben uns nicht zu sehr aufgehalten. Die mathematischen Voraussetzungen für die modellierung der geometrischen Körper waren auch eher niedrig, weswegen wir mit ausschließlich guten Gefühlen diese Aufgabe abschließen konnten.
