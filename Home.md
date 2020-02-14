@@ -1,4 +1,4 @@
-Willkommen im Wiki zum Abschlussprojekt im Modul**Grundlagen der künstlichen Intelligen**.
+Willkommen im Wiki zum Abschlussprojekt im Modul**Grundlagen der künstlichen Intelligenz**.
 
 **Dozent:**
 Prof. Dr. Frank Kammer
