@@ -1,7 +1,7 @@
 ![](https://github.com/JannikWinter/SWT-P_SS_19_Social/blob/master/wiki/images/thm_logo.png)
 
 * [Home](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki)
-* [Code Dokumentation]()
+* [Softwaredokumentation]()
 
 # Tutorials
 
