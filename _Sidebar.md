@@ -16,6 +16,6 @@
 * [4: Objekterkennung](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Aufgabe-4:-Objekterkennung)
 * [5: 3D-Modell](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Aufgabe-5:-3D-Modell)
 
-# Bonusaufgabe
+# Bonus
 
 * [8: Rainbow Ball lösen](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Aufgabe-8:-Rainbow-Ball-l%C3%B6sen)
