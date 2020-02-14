@@ -7,7 +7,7 @@
 **3.** In Android Studio den Ordner "app" als Projekt öffnen
 <br>
 
-**4.** Im Terminal ```pub get``` ausführen
+**4.** Im Terminal ```flutter pub get``` ausführen
 <br>
 
 **5.** Android Smartphone anschließen
