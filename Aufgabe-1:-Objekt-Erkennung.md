@@ -4,7 +4,7 @@
 Wir haben nicht wirklich lange nach einer Alternative zu TensorFlow für diese Aufgabe gesucht, da es uns empfohlen wurde. Dies aber auch zu Recht, da in der Zeit, in der wir nach Alternativen gesucht haben nicht wirklich eine vergleichbares Framework gefunden haben, welches so mächtig und gut dokumentiert ist wie TensorFlow. Wir sind nicht dem in der Aufgabenstellung vermerkten Link gefolgt, sondern haben selber nach einer kurzen Google-Suche folgende Seite gefunden:
 <br>
 <br>
-[https://www.tensorflow.org/lite/models/object_detection/overview](https://www.tensorflow.org/lite/models/object_detection/overview).
+[https://www.tensorflow.org/lite/models/object_detection/overview](https://www.tensorflow.org/lite/models/object_detection/overview)
 <br>
 <br>
 Auf der Seite wird von Google sehr schön auf eine simple Art und Weise erklärt, was Object Detection ist. Außerdem wird das TFLite Framework vorgestellt, welches es ermöglicht TensorFlow-Modelle auch auf leistungsschwächeren Geräten, wie z.B. Smartphones und Raspberry Pis auszuführen. 
