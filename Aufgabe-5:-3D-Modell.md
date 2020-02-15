@@ -12,7 +12,7 @@ Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig d
 Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube vor die Kamera halten möglichst so, dass eine einzelne Seite erkennbar ist und die App erhält somit durch die Objekterkennung den Bildauschnitt mit der Würfelseite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten auslesen:
 <br>
 <br>
-**x, y, w (width), h (height) beschreiben ein Rechteck wo die Objekterkennung eine Würfelseite erkennt**
+**x, y, w (width), h (height) beschreiben ein Rechteck wo eine Würfelseite erkennt wurde**
 <br>
 <br>
 ( **x + 1/6 * w | y + 1/6 * h** ) -> oben links
