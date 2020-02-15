@@ -25,7 +25,7 @@ Bei der letzten Anwendung der App geht es um die Erfassung des Zustands eines Ma
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
 <br>
 
-**Achtung:** Manchmal meint man das man alle Farben richtig erkannt hat, aber es ist sehr einfach z.B. hellblau und cyan oder rot und pink zu verwechseln, selbst bei geeigneten Lichtverhältnissen. Falls das Modell nicht konsistent ist, nachdem alle Ringe erkannt und gesperrt wurden, empfehlen wir alle Ringe mit einem langen Druck durchzugehen, und zu überprüfen ob die aktuelle Farbe richtig gesetzt ist. Wenn das Modell konsistent ist wird das lösen sicher funktionieren.
+**Achtung:** Manchmal denkt man, dass man alle Farben richtig erkannt hat, aber es ist sehr einfach z.B. hellblau und cyan oder rot und pink zu verwechseln, selbst bei geeigneten Lichtverhältnissen. Falls das Modell nicht konsistent ist, nachdem alle Ringe erkannt und gesperrt wurden, empfehlen wir alle Ringe mit einem langen Druck durchzugehen, und zu überprüfen ob die aktuelle Farbe richtig gesetzt ist. Wenn das Modell konsistent ist wird das lösen sicher funktionieren.
 <br>
 <br>
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/balldetected.jpg" width="200"/>
