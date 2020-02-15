@@ -20,4 +20,4 @@ Bei der letzten Anwendung der App geht es um die Erfassung des Zustands eines Ma
 * Prüfen, ob der gescannte Zustand des Magic Rainbow Balls konsistent ist
 * Lösen, zeigt einen Lösungsweg für den Magic Rainbow Balls, falls dieser konsistent ist
 * Exportieren, den Zustand als JSON-String in die Zwischenablage kopieren, um ihn als 3D-Modell darzustellen
-<img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/balldetect.jpg" width="200"/>
+<img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/balldetected.jpg" width="200"/>
