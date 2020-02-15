@@ -1,4 +1,4 @@
-# App Nutzung
+# Vorwort
 
 Falls sie die App noch nicht installiert haben drücken sie bitte [hier](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender-benutzen), um sich das Tutorial zur Installation anzusehen. In der von uns entwickelten App gibt es drei verschiedene Anwendungsbereiche, diese lassen sich über ein Menü, welches sich in der oberen linken Ecke befindet, wählen.
 
