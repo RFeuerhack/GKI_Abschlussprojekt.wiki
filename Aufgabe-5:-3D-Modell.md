@@ -14,32 +14,23 @@ Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Je
 <br>
 ```
 **x, y, w (width), h (height) beschreiben ein Rechteck wo eine Würfelseite erkennt wurde**
-<br>
-<br>
+
 ( **x + 1/6 * w | y + 1/6 * h** ) → oben links
-<br>
-<br>
+
 ( **x + 3/6 * w | y + 1/6 * h** ) → oben mitte
-<br>
-<br>
+
 ( **x + 5/6 * w | y + 1/6 * h** ) → oben rechts
-<br>
-<br>
+
 ( **x + 1/6 * w | y + 3/6 * h** ) → mitte links
-<br>
-<br>
+
 ( **x + 3/6 * w | y + 3/6 * h** ) → mitte mitte
-<br>
-<br>
+
 ( **x + 5/6 * w | y + 3/6 * h** ) → mitte rechts
-<br>
-<br>
+
 ( **x + 1/6 * w | y + 5/6 * h** ) → unten links
-<br>
-<br>
+
 ( **x + 3/6 * w | y + 5/6 * h** ) → unten mitte
-<br>
-<br>
+
 ( **x + 5/6 * w | y + 5/6 * h** ) → unten rechts
 ```
 
