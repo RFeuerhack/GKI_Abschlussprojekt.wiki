@@ -4,7 +4,7 @@
 **2.** Repository klonen
 <br>
 
-**3.** In Android Studio den Ordner "app" als Projekt öffnen
+**3.** In Android Studio den Ordner „app“ als Projekt öffnen
 <br>
 
 **4.** Im Terminal ```flutter pub get``` ausführen
