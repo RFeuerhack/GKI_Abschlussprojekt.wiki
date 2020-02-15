@@ -21,7 +21,7 @@ Bei der letzten Anwendung der App geht es um die Erfassung des Zustands eines Ma
 * Prüfen, ob der gescannte Zustand des Magic Rainbow Balls konsistent ist
 * Lösen, zeigt einen Lösungsweg für den Magic Rainbow Balls, hierbei wird immer die Farbe der Kugel benannt und darauf folgend von welchem Ring zu welchem Ring diese verschoben werden soll<br>
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
-* Exportieren, den Zustand als JSON-String in die Zwischenablage kopieren, um ihn mit unserem Blender Skripten als 3D-Modell darzustellen<br>
+* Exportieren, den Zustand als JSON-String in die Zwischenablage kopieren, um ihn mit unserem [Blender Skripten als 3D-Modell darzustellen](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender-benutzen)<br>
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/balldetected.jpg" width="200"/>
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/solution.jpg" title="Lösungsweg für den Magic Rainbow Ball" width="200"/>
