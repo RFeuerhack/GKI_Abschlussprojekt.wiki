@@ -12,3 +12,5 @@
 
 **5.** Das Script mit "Run Script" oben rechts ausführen (Alt + P)
 <br>
+<br>
+**Disclaimer** Die Anordnung der Ringe und Kugeln im 3D-Modell ist für einen bestimmten Magic Rainbow Ball vorgefertigt und kann bei anderen Magic Rainbow Balls abweichen.
