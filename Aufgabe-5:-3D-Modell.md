@@ -12,36 +12,36 @@ Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig d
 Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube vor die Kamera halten möglichst so, dass eine einzelne Seite erkennbar ist und die App erhält somit durch die Objekterkennung den Bildauschnitt mit der Würfelseite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten auslesen:
 <br>
 <br>
+```
 **x, y, w (width), h (height) beschreiben ein Rechteck wo eine Würfelseite erkennt wurde**
 <br>
 <br>
-( **x + 1/6 * w | y + 1/6 * h** ) --> oben links
+( **x + 1/6 * w | y + 1/6 * h** ) &rarr oben links
 <br>
 <br>
-( **x + 3/6 * w | y + 1/6 * h** ) -> oben mitte
+( **x + 3/6 * w | y + 1/6 * h** ) &rarr oben mitte
 <br>
 <br>
-( **x + 5/6 * w | y + 1/6 * h** ) -> oben rechts
+( **x + 5/6 * w | y + 1/6 * h** ) &rarr oben rechts
 <br>
 <br>
-( **x + 1/6 * w | y + 3/6 * h** ) -> mitte links
+( **x + 1/6 * w | y + 3/6 * h** ) &rarr mitte links
 <br>
 <br>
-( **x + 3/6 * w | y + 3/6 * h** ) -> mitte mitte
+( **x + 3/6 * w | y + 3/6 * h** ) &rarr mitte mitte
 <br>
 <br>
-( **x + 5/6 * w | y + 3/6 * h** ) -> mitte rechts
+( **x + 5/6 * w | y + 3/6 * h** ) &rarr mitte rechts
 <br>
 <br>
-( **x + 1/6 * w | y + 5/6 * h** ) -> unten links
+( **x + 1/6 * w | y + 5/6 * h** ) &rarr unten links
 <br>
 <br>
-( **x + 3/6 * w | y + 5/6 * h** ) -> unten mitte
+( **x + 3/6 * w | y + 5/6 * h** ) &rarr unten mitte
 <br>
 <br>
-( **x + 5/6 * w | y + 5/6 * h** ) -> unten rechts
-<br>
-<br>
+( **x + 5/6 * w | y + 5/6 * h** ) &rarr unten rechts
+```
 
 Jeder ermittelte RGB-Wert wird in den **Lab-Farbraum** umgerechnet. Anschließend wird mit dem gewonnenen Werten die wahrgenommene Farbdistanz (**Delta E**) zu 6 Lab-Farbwertern berechnet, welche die 6 Farben eines Rubic's Cubes repräsentieren. Wir nehmen nun an das ein gemessener RGB z.B. rot ist, wenn **Delta E** zu dem repräsentativen Lab-Farbwert für rot am kleinsten ist. Dieser Vorgang wird für alle neun Teile der Seite durchgeführt. Dies wiederum kann man für alle 6 Seiten des Würfels wiederholen.
 
