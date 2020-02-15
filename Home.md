@@ -4,5 +4,7 @@ Willkommen im Wiki zum Abschlussprojekt im Modul **Grundlagen der künstlichen I
 Prof. Dr. Frank Kammer
 
 **Projektbeteiligte:**
-Philipp Händler, Robert Feuerhack, Felix Brübach
+Robert Feuerhack, Felix Brübach und Philipp Alexander Händler
+
+
 
