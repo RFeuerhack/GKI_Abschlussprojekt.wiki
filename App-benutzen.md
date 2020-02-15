@@ -4,13 +4,15 @@ Falls sie die App noch nicht installiert haben drücken sie bitte [hier](https:/
 
 # Cube & Ball Detection
 
-Der erste Anwendungsbereich der sich in der App nutzen lässt, kann man sich anzeigen lassen, wo auf dem von der Kamera des Smartphones erfassten Bild sich ein Rubik's Cube oder ein Magic Rainbow Ball befindet, dieser wird dann mit einem schwarzen Rechteck umrandet.
-
+Der erste Anwendungsbereich der sich in der App nutzen lässt, zeigt an, wo auf dem von der Kamera des Smartphones erfassten Bild sich ein Rubik's Cube oder ein Magic Rainbow Ball befindet, dieser wird dann mit einem schwarzen Rechteck umrandet.
+<img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/cubeball.jpg" width="200"/>
 # Cube State Detection
 
 Als Nächstes gibt es die Möglichkeit den Zustand eines Rubik's Cubes zu erfassen, dazu hält man den Rubik's Cube gerade vor die Kamera und drückt, sobald die Vorschau der Seite mit dem Original übereinstimmt, auf das Feld mit der entsprechenden Farbe, des mittleren Feldes des Würfels, am unteren Rand des Bildschirms. Dabei ist zu beachten, dass der Würfel die richtige Oberseite hat. Es sollen die vier Seiten Blau, Orange, Grün und Rot mit der weißen Seite nach oben erfasst werden, bei der gelben Seite soll sich Blau oben befinden und bei der weißen Seite Grün. Wenn man alle Seiten erkannt hat, kann man auf den Pfeil in der rechten unteren Ecke drücken und sich das Modell im JSON-Format in die Zwischenablage kopieren, diese lässt sich dann mit Blender darstellen.<br>
-[Hier geht's zum Blender Tutorial](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender-benutzen)
-
+[Hier geht's zum Blender Tutorial](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender-benutzen)<br>
+<img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/cubedetect.jpg" width="200"/>
+→ 
+<img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/cubedetect2.jpg" width="200"/>
 
 # Ball State Detection
 
