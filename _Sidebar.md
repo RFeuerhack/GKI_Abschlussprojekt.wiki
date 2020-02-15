@@ -5,7 +5,8 @@
 
 # Tutorials
 
-* [App](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Installation)
+* [App installieren](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Installation)
+* [App benutzen](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Benutzung)
 * [Blender](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender)
 
 # Aufgaben
