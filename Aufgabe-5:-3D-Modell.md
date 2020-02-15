@@ -2,16 +2,16 @@
 
 ## Einleitung
 
-Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig dass wir in diesem Projektteil ein möglichst schönes Ergebnis erzielen wollen. Um dies umzusetzen haben wir uns verschiedene Möglichkeiten angeschaut und ausprobiert. Zuerst müssen wir uns aber überlegen, wie wir aus den über die Handykamera aufgenommen Bilder des Videostreams Informationen über den Zustand des Rubik's Cubes, sowie des Magic Rainbow Balls gewinnen.
+Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig, dass wir in diesem Projektteil ein möglichst schönes Ergebnis erzielen wollen. Um dies umzusetzen haben wir uns verschiedene Möglichkeiten angeschaut und ausprobiert. Zuerst müssen wir uns aber überlegen, wie wir aus den über die Handykamera aufgenommen Bilder des Videostreams Informationen über den Zustand des Rubik's Cubes, sowie des Magic Rainbow Balls gewinnen.
 
 ## Erklärung der Ideen
 
 ### Ermitteln der Zustände
 
 #### Rubik's Cube
-Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube möglichst so vor die Kamera halten, dass eine einzelne Seite erkennbar ist. Dadurch erhalten wir einen Bildauschnitt der vorgezeigten Seite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten des Bildausschnittes auslesen:
+Unsere Strategie, um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube möglichst so vor die Kamera halten, dass eine einzelne Seite erkennbar ist. Dadurch erhalten wir einen Bildausschnitt der vorgezeigten Seite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten des Bildausschnittes auslesen:
 ```
-x, y, w (width), h (height) beschreiben ein Rechteck in dem eine Würfelseite erkannt wurde
+x, y, w (width), h (height) beschreiben ein Rechteck, in dem eine Würfelseite erkannt wurde
 
 ( x + 1/6 * w | y + 1/6 * h ) → oben links
 
@@ -35,7 +35,7 @@ x, y, w (width), h (height) beschreiben ein Rechteck in dem eine Würfelseite er
 Jeder ermittelte RGB-Wert wird in den **Lab-Farbraum** umgerechnet. Anschließend wird mit dem gewonnenen Werten die wahrgenommene Farbdistanz (**Delta E**) zu 6 Lab-Farbwertern berechnet, welche die 6 Farben eines Rubik's Cubes repräsentieren. Wir nehmen nun an das ein gemessener RGB z.B. rot ist, wenn **Delta E** zu dem repräsentativen Lab-Farbwert von rot am kleinsten ist. Dieser Vorgang wird für alle neun Teile der Seite durchgeführt. Dies wiederum kann man für alle 6 Seiten des Würfels wiederholen.
 
 #### Magic Rainbow Ball
-Am Anfang hatten wir die Idee einfach die Struktur „Ball mit Ring“ mittels Object Detection zu erkennen und dann über Farbanteile in dem gewonnenen Bildausschnitt mittels K-Means (Farbclustering) herauszufinden, welche Farbe der Ball und welche Farbe der Ring hat. Wir haben auch überlegt die Balles zu bestimmen, weil man diese Information auch für Validierungszwecken hätte nutzen können. Diese Idee haben wir aber erstmal zurückgestellt und ein Objekterkennungsmodell erstellt welches alle Ringe und Bälle des Magic Rainbow Balls einzeln erkennt und dann nur noch nach Überlappungen bei gefundenen Bildauschnitten sucht. So konnten wir Aussagen treffen wie z.B. die rote Kugel liegt im blauen Ring. Da dies sehr gut funktioniert hat, haben wir die vorherige Idee nicht mehr nachverfolgt.
+Am Anfang hatten wir die Idee einfach die Struktur „Ball mit Ring“ mittels Object Detection zu erkennen und dann über Farbanteile in dem gewonnenen Bildausschnitt mittels K-Means (Farbclustering) herauszufinden, welche Farbe der Ball und welche Farbe der Ring hat. Wir haben auch überlegt die Balles zu bestimmen, weil man diese Information auch für Validierungszwecken hätte nutzen können. Diese Idee haben wir aber erstmal zurückgestellt und ein Objekterkennungsmodell erstellt, welches alle Ringe und Bälle des Magic Rainbow Balls einzeln erkennt und dann nur noch nach Überlappungen bei gefundenen Bildausschnitten sucht. So konnten wir Aussagen treffen wie z.B. die rote Kugel liegt im blauen Ring. Da dies sehr gut funktioniert hat, haben wir die vorherige Idee nicht mehr nachverfolgt.
 
 ### Visualisierung
 
@@ -50,7 +50,7 @@ In Blender konnten wir für die Modellierung der geometrischen Körper die gleic
 ## Evaluierung
 
 Die anfängliche Nutzung von ```pygame``` hat einige Zeit gekostet und war somit ein kleinerer Rückschlag. Dennoch konnten die mathematischen Koordinaten für den Dodekaeder übernommen werden.<br>
-Die Nutzung von Blender gestaltete sich zunächst als schwierig, da wir noch nie mit dieser Software gearbeitet haben und zugehörige Dokumentation nicht sehr einsteigerfreundlich ist. Dennoch denken wir dass dies der richtige Schritt war um das bestmögliche Ergebnis der 3D-Modellierung zu erzielen, denn sobald man sich in Blender eingearbeitet hat lässt sich sehr effizient mit der Software arbeiten.
+Die Nutzung von Blender gestaltete sich zunächst als schwierig, da wir noch nie mit dieser Software gearbeitet haben und zugehörige Dokumentation nicht sehr einsteigerfreundlich ist. Dennoch denken wir, dass dies der richtige Schritt war, um das bestmögliche Ergebnis der 3D-Modellierung zu erzielen, denn sobald man sich in Blender eingearbeitet hat lässt sich sehr effizient mit der Software arbeiten.
 
 ## Fazit
 
