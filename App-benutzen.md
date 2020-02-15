@@ -2,7 +2,7 @@
 
 Falls sie die App noch nicht installiert haben drücken sie bitte [hier](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender-benutzen), um sich das Tutorial zur Installation anzusehen. In der von uns entwickelten App gibt es drei verschiedene Anwendungsbereiche, diese lassen sich über ein Menü, welches sich in der oberen linken Ecke befindet, wählen.
 
-# Cube& Ball Detection
+# Cube & Ball Detection
 
 Der erste Anwendungsbereich der sich in der App nutzen lässt, kann man sich anzeigen lassen, wo auf dem von der Kamera des Smartphones erfassten Bild sich ein Rubik's Cube oder ein Magic Rainbow Ball befindet, dieser wird dann mit einem schwarzen Rechteck umrandet.
 
