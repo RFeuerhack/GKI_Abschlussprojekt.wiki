@@ -8,7 +8,7 @@ Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig d
 
 ### Ermitteln der Zustände
 
-#### Zauberwürfel
+#### Rubik's Cube
 Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube vor die Kamera halten möglichst so, dass eine einzelne Seite erkennbar ist und die App erhält somit durch die Objekterkennung den Bildauschnitt mit der Würfelseite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten auslesen:
 <br>
 <br>
@@ -58,7 +58,7 @@ Bei der 3D-Modellierung wurden wir vor eine Herausforderung gestellt. Wie könne
 
 #### Die Blender Software
 
-In Blender konnten wir für die Modellierung der geometrischen Körper die gleichen mathematischen Formeln und Koordinaten wie bei der pygame Variante nutzen, was uns einige anfängliche Arbeit ersparte. Ebenfalls vereinfachte die Blender Software durch schon vorgefertigte Formen wie Kugeln und Ringe die weitere Arbeit an den Modellen. Des weiteren war es von Vorteil, dass Blender die sogenannte Blender-Python-API besitzt. Mit Hilfe dieser war es uns dann möglich die Einzelnen Objekte mit einem Pythonscript zu verändern, verschieben und zu färben.
+In Blender konnten wir für die Modellierung der geometrischen Körper die gleichen mathematischen Formeln und Koordinaten wie bei der pygame Variante nutzen, was uns einige anfängliche Arbeit ersparte. Ebenfalls vereinfachte die Blender Software durch schon vorgefertigte Formen wie Kugeln und Ringe die weitere Arbeit an den Modellen. Des Weiteren war es von Vorteil, dass Blender die sogenannte Blender-Python-API besitzt. Mit Hilfe dieser war es uns dann möglich die einzelnen Objekte mit einem Pythonscript zu verändern, verschieben und zu färben.
 
 ## Evaluierung
 
