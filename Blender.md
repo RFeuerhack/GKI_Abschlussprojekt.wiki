@@ -4,7 +4,7 @@
 **2.** Repository klonen
 <br>
 
-**3.** In Blender die jeweiligen Dateien (Rubix.blend für den Zauberwürfel bzw. Rainball.blend für den Rainbowball) im Ordner "blender" öffnen
+**3.** In Blender die jeweiligen Dateien (Rubix.blend für den Rubik's Cube bzw. Rainball.blend für den Magic Rainbow Ball) im Ordner "blender" öffnen
 <br>
 
 **4.** Im scripting-context (rechte Seite) den erstellten JSON-String in das "colordic" einfügen
