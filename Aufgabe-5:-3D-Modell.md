@@ -2,15 +2,61 @@
 
 ## Einleitung
 
-Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig dass wir in diesem Projektteil ein möglichst schönes Ergebnis erzielen wollen. Um dies umzusetzen haben wir uns verschiedene Möglichkeiten angeschaut und ausprobiert. Die als JSON-Objekt geparsten Werte der Objekterkennung konnten einfach als python dictionary angelegt werden, weswegen wir eine python Anwendung zur Erstellung des Modells benötigten. 
+Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig dass wir in diesem Projektteil ein möglichst schönes Ergebnis erzielen wollen. Um dies umzusetzen haben wir uns verschiedene Möglichkeiten angeschaut und ausprobiert. Zuerst müssen wir uns aber überlegen, wie wir aus den über die Handykamera aufgenommen Bilder des Videostreams Informationen über den Zustand des Zaubewürfels, sowie des Magic Rainbow Balls gewinnen.
 
 ## Erklärung der Ideen
 
-### Erste Ansätze mit pygame
+### Ermitteln der Zustände
+
+#### Zauberwürfel
+Unsere Strategie um den Gesamtzustand des Würfels herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Würfel vor die Kamera halten möglichst so, dass eine einzelne Seite erkennbar ist und die App erhält somit durch die Objekterkennung den Bildauschnitt mit der Würfelseite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten auslesen:
+<br>
+<br>
+(x, y, w (width), h (height) beschreiben ein Rechteck/den Bildausschnitt wo die Objekterkennung eine Würfelseite erkennt)
+<br>
+<br>
+( x + 1/6 * w | y + 1/6 * h) -> oben links
+<br>
+<br>
+( x + 3/6 * w | y + 1/6 * h) -> oben mitte
+<br>
+<br>
+( x + 5/6 * w | y + 1/6 * h) -> oben rechts
+<br>
+<br>
+( x + 1/6 * w | y + 3/6 * h) -> mitte links
+<br>
+<br>
+( x + 3/6 * w | y + 3/6 * h) -> mitte mitte
+<br>
+<br>
+( x + 5/6 * w | y + 3/6 * h) -> mitte rechts
+<br>
+<br>
+( x + 1/6 * w | y + 5/6 * h) -> unten links
+<br>
+<br>
+( x + 3/6 * w | y + 5/6 * h) -> unten mitte
+<br>
+<br>
+( x + 5/6 * w | y + 5/6 * h) -> unten rechts
+<br>
+<br>
+
+Jeder ermittelte RGB-Wert wird in den Cielab ... todo
+
+
+
+
+#### Magic Rainbow Ball
+
+### Visualisierung
+
+#### Erste Ansätze mit pygame
 
 Bei der 3D-Modellierung wurden wir vor eine Herausforderung gestellt. Wie können wir die aus der Objekterkennung geparsten Daten als 3D-Modell realisieren. Zunächst kam uns das pygame package in den Sinn, mit dem man ein Koordinatensystem erstellen und Punkte darin zu Linien und Flächen verbinden kann. Diesen Ansatz verfolgten wir auch zunächst, bis wir mit den vorgefertigten geometrischen Körpern (Würfel und Dodekaeder) Probleme bekamen diese zu den eigentlich gewollten Zauberwürfel und Rainbow Ball zu modellieren. Durch die eher „steife“ Implementierung der Koordinatenpunkte und deren Verbindungen war es fast unmöglich die Kugeln für den Rainbow Ball zu erstellen, geschweige denn die Einfärbung ordentlich zu programmieren. Nach mehreren gescheiterten Versuchen sind wir zu dem Entschluss gekommen die pygame Variante zu verwerfen und uns lieber auf die umfangreichere Blender-Software zu konzentrieren, auf welche wir bei Recherchen gestoßen sind.
 
-### Die Blender Software
+#### Die Blender Software
 
 In Blender konnten wir für die Modellierung der geometrischen Körper die gleichen mathematischen Formeln und Koordinaten wie bei der pygame Variante nutzen, was uns einige anfängliche Arbeit ersparte. Ebenfalls vereinfachte die Blender Software durch schon vorgefertigte Formen wie Kugeln und Ringen die weitere Arbeit an den Modellen. Des weiteren war es von Vorteil, dass Blender die sogenannte Blender-Python-API besitzt. Mit Hilfe dieser war es uns dann möglich die Einzelnen Objekte mit einem Pythonscript zu verändern, verschieben und zu färben.
 
