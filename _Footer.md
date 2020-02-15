@@ -1,1 +1,1 @@
-**Grundlagen der künstlichen Intelligenz WS 19/20**
+**Grundlagen der künstlichen Intelligenz WS19/20**
