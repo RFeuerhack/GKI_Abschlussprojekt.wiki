@@ -14,3 +14,6 @@
 <br>
 
 **6.** In Android Studio oben rechts auf den grünen Pfeil drücken
+```
+[Hier](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/App-benutzen) geht es zur Bedienungsanleitung für die App.`
+```
