@@ -9,7 +9,7 @@ Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig d
 ### Ermitteln der Zustände
 
 #### Rubik's Cube
-Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube möglichst so vor die Kamera halten, dass eine einzelne Seite erkennbar ist. Dadurch erhalten wir einen Bildauschnitt mit der Seite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten auslesen bestimmen:
+Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube möglichst so vor die Kamera halten, dass eine einzelne Seite erkennbar ist. Dadurch erhalten wir einen Bildauschnitt der vorgezeigten Seite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten des Bildausschnittes auslesen:
 <br>
 <br>
 ```
