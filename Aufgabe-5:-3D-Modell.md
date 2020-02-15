@@ -12,34 +12,34 @@ Bei der Aufgabenstellung ein 3D-Modell zu erstellen waren wir uns direkt einig d
 Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Jede Seite wird einzeln gescannt. Wir müssen also die Objekterkennung so gestalten, dass sie Würfelseiten erkennt. Dann kann der Nutzer den Cube vor die Kamera halten möglichst so, dass eine einzelne Seite erkennbar ist und die App erhält somit durch die Objekterkennung den Bildauschnitt mit der Würfelseite. Jetzt können wir die Farben der Würfelteile erhalten, indem wir vorerst die RGB an folgenden Koordinaten auslesen:
 <br>
 <br>
-(x, y, w (width), h (height) beschreiben ein Rechteck/den Bildausschnitt wo die Objekterkennung eine Würfelseite erkennt)
+**x, y, w (width), h (height) beschreiben ein Rechteck wo die Objekterkennung eine Würfelseite erkennt**
 <br>
 <br>
-( x + 1/6 * w | y + 1/6 * h) -> oben links
+( **x + 1/6 * w | y + 1/6 * h** ) -> oben links
 <br>
 <br>
-( x + 3/6 * w | y + 1/6 * h) -> oben mitte
+( **x + 3/6 * w | y + 1/6 * h** ) -> oben mitte
 <br>
 <br>
-( x + 5/6 * w | y + 1/6 * h) -> oben rechts
+( **x + 5/6 * w | y + 1/6 * h** ) -> oben rechts
 <br>
 <br>
-( x + 1/6 * w | y + 3/6 * h) -> mitte links
+( **x + 1/6 * w | y + 3/6 * h** ) -> mitte links
 <br>
 <br>
-( x + 3/6 * w | y + 3/6 * h) -> mitte mitte
+( **x + 3/6 * w | y + 3/6 * h** ) -> mitte mitte
 <br>
 <br>
-( x + 5/6 * w | y + 3/6 * h) -> mitte rechts
+( **x + 5/6 * w | y + 3/6 * h** ) -> mitte rechts
 <br>
 <br>
-( x + 1/6 * w | y + 5/6 * h) -> unten links
+( **x + 1/6 * w | y + 5/6 * h** ) -> unten links
 <br>
 <br>
-( x + 3/6 * w | y + 5/6 * h) -> unten mitte
+( **x + 3/6 * w | y + 5/6 * h** ) -> unten mitte
 <br>
 <br>
-( x + 5/6 * w | y + 5/6 * h) -> unten rechts
+( **x + 5/6 * w | y + 5/6 * h** ) -> unten rechts
 <br>
 <br>
 
