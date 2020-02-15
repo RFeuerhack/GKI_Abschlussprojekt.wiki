@@ -2,9 +2,10 @@
 dass diese den Rainbow Ball Cube sowie einen Zauberwürfel erkennen. Nutzen Sie ein git-Repository für Ihre Softwareentwicklung.
 
 ## Einleitung
+Wir haben uns bereits in [Aufgabe 1](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Aufgabe-1:-Objekt-Erkennung) dazu entschieden TensorFlow bzw. TFLite zu benutzen. Nach kurzer Recherche haben wir herausgefunden, dass wir uns nun um diese Aufgabe mit den Technologien für die wir uns entschieden haben, mit der [TensorFlow Object Detection API](https://github.com/tensorflow/models/tree/master/research/object_detection) auseinandersetzen müssen. 
 
-## Erklärung der Ideen
+## Vorgehensweise
+Wir mussten herausfinden, wie man mit der [TensorFlow Object Detection API](https://github.com/tensorflow/models/tree/master/research/object_detection) eigene Modelle trainiert. Wir haben dieses [Turorial](https://github.com/EdjeElectronics/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi) und dieses [Tutorial](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10) gefunden, welche sich als sehr hilfreich herausgestellt haben. Dort ist genau beschrieben, wie man die API zum laufen bringt und aus den in [Aufgabe 3](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Aufgabe-3:-Muster-erstellen) entstandenen Trainingsdaten sogenannte TFRecords erstellen kann, mit denen man dann wiederum Modelle aus dem [Detection Model Zoo](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md) trainieren kann. Wir haben uns für das Modell mit dem Namen **ssd_mobilenet_v2_coco** entschieden, da es nicht nur eine sehr gute Bewertung hat, sondern auch, weil wir nur Modelle, die auf **SSD** basieren nutzen können, da das TFLite Plugin für **Flutter** (Framework für die App) nur **YOLO** und **SSD** Modelle unterstützt und im [Detection Model Zoo](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md) keine Modelle, die auf **YOLO** basieren, angeboten werden. Wir haben eine Woche vor der Präsentation jede Nacht einen Rechner laufen lassen um Modelle für die verschiedenen Aufgabenstellungen zu trainieren. (~12h, 16GB Ram, 1080TI, i7-8770k) Diese Modelle wurden dann mithilfe der obigen Tutorials noch in das **.tflite** Format konvertiert und in das Beispielprojekt aus [Aufgabe 2](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Aufgabe-2:-L%C3%B6sung-nachvollziehen) eingesetzt.
 
 ## Evaluierung
-
-## Fazit
+Die App hat nachdem wir die gewonnenen Modelle eingesetzt haben, alles was wir wollten z.B. Zauberwürfel oder Ringe auf dem Magic Rainbow Ball problemlos erkannt.
