@@ -4,7 +4,7 @@ Falls sie die App noch nicht installiert haben drücken sie bitte [hier](https:/
 
 # Cube & Ball Detection
 
-Der erste Anwendungsbereich der sich in der App nutzen lässt, zeigt an, wo auf dem von der Kamera des Smartphones erfassten Bild sich ein Rubik's Cube oder ein Magic Rainbow Ball befindet, dieser wird dann mit einem schwarzen Rechteck umrandet.<br><br>
+Der erste Anwendungsbereich der sich in der App nutzen lässt, zeigt an, wo auf dem von der Kamera des Smartphones erfassten Bild sich ein **Rubik's Cube** oder ein **Magic Rainbow Ball** befindet, dieser wird dann mit einem schwarzen Rechteck umrandet.<br><br>
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/cubeball.jpg" width="200"/>
 # Cube State Detection
 
