@@ -10,4 +10,4 @@ Der **Magic Rainbow Ball** ist einem Schiebepuzzle sehr ähnlich, deshalb haben 
 Es gab nirgends wirklich bemerkenswerte Schwierigkeiten. Wenn man gut programmieren kann und die im oberen Punkt beschriebenen Aspekte versteht, ist es sehr leicht die Aufgabe zu lösen.
 
 ## Fazit
-Unsere Implementierung findet in wenigen Sekunden einen Lösungsweg der immer ungefähr 20 Schritte benötigt um den **Magic Rainbowball** zu lösen, wenn dieser gut durchgemischt ist. Falls er nicht durchgemischt ist, werden natürlich kürzere Wege gefunden.
+Unsere Implementierung findet in wenigen Sekunden einen Lösungsweg der immer ungefähr 20 Schritte benötigt um den **Magic Rainbow Ball** zu lösen, wenn dieser gut durchgemischt ist. Falls er nicht durchgemischt ist, werden natürlich kürzere Wege gefunden.
