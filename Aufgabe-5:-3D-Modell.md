@@ -15,23 +15,23 @@ Unsere Strategie um den Gesamtzustand des Cubes herauszufinden, war folgende. Je
 ```
 x, y, w (width), h (height) beschreiben ein Rechteck wo eine Würfelseite erkennt wurde
 
-( **x + 1/6 * w | y + 1/6 * h** ) → oben links
+( x + 1/6 * w | y + 1/6 * h ) → oben links
 
-( **x + 3/6 * w | y + 1/6 * h** ) → oben mitte
+( x + 3/6 * w | y + 1/6 * h ) → oben mitte
 
-( **x + 5/6 * w | y + 1/6 * h** ) → oben rechts
+( x + 5/6 * w | y + 1/6 * h ) → oben rechts
 
-( **x + 1/6 * w | y + 3/6 * h** ) → mitte links
+( x + 1/6 * w | y + 3/6 * h ) → mitte links
 
-( **x + 3/6 * w | y + 3/6 * h** ) → mitte mitte
+( x + 3/6 * w | y + 3/6 * h ) → mitte mitte
 
-( **x + 5/6 * w | y + 3/6 * h** ) → mitte rechts
+( x + 5/6 * w | y + 3/6 * h ) → mitte rechts
 
-( **x + 1/6 * w | y + 5/6 * h** ) → unten links
+( x + 1/6 * w | y + 5/6 * h ) → unten links
 
-( **x + 3/6 * w | y + 5/6 * h** ) → unten mitte
+( x + 3/6 * w | y + 5/6 * h ) → unten mitte
 
-( **x + 5/6 * w | y + 5/6 * h** ) → unten rechts
+( x + 5/6 * w | y + 5/6 * h ) → unten rechts
 ```
 
 Jeder ermittelte RGB-Wert wird in den **Lab-Farbraum** umgerechnet. Anschließend wird mit dem gewonnenen Werten die wahrgenommene Farbdistanz (**Delta E**) zu 6 Lab-Farbwertern berechnet, welche die 6 Farben eines Rubic's Cubes repräsentieren. Wir nehmen nun an das ein gemessener RGB z.B. rot ist, wenn **Delta E** zu dem repräsentativen Lab-Farbwert für rot am kleinsten ist. Dieser Vorgang wird für alle neun Teile der Seite durchgeführt. Dies wiederum kann man für alle 6 Seiten des Würfels wiederholen.
