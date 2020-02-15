@@ -23,7 +23,5 @@ Bei der letzten Anwendung der App geht es um die Erfassung des Zustands eines Ma
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
 * Exportieren, den Zustand als JSON-String in die Zwischenablage kopieren, um ihn mit unserem Blender Skripten als 3D-Modell darzustellen<br>
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
-<br>
-<br>
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/balldetected.jpg" width="200"/>
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/solution.jpg" title="Lösungsweg für den Magic Rainbow Ball" width="200"/>
