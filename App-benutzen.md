@@ -4,7 +4,7 @@ Falls sie die App noch nicht installiert haben drücken sie bitte [hier](https:/
 
 # Cube & Ball Detection
 
-Der erste Anwendungsbereich der sich in der App nutzen lässt, zeigt an, wo auf dem von der Kamera des Smartphones erfassten Bild sich ein **Rubik's Cube** oder ein **Magic Rainbow Ball** befindet, dieser wird dann mit einem schwarzen Rechteck umrandet.<br><br>
+Der erste Anwendungsbereich, der sich in der App nutzen lässt, zeigt an, wo auf dem von der Kamera des Smartphones erfassten Bild sich ein **Rubik's Cube** oder ein **Magic Rainbow Ball** befindet, dieser wird dann mit einem schwarzen Rechteck umrandet.<br><br>
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/cubeball.jpg" width="200"/>
 # Cube State Detection
 
@@ -19,13 +19,13 @@ Als nächstes gibt es die Möglichkeit den Zustand eines Rubik's Cubes zu erfass
 
 Bei der letzten Anwendung der App geht es um die Erfassung des Zustands eines Magic Rainbow Balls. Hier sucht der Nutzer sich einen Ring aus, welchen er erkennen möchte, diesen drückt er in der Ringauswahl. Sobald der gewünschte Ring entsperrt ist, kann der Nutzer den jeweiligen Ring vor die Kamera halten und den entsperrten Ring wieder sperren, sobald die Ballfarbe erkannt wurde. Falls Probleme entstehen, kann man den Ring gedrückt halten, um die aktuell erkannte Farbe zu überprüfen oder manuell die Farbe zu wählen. Dieses Verfahren wird für alle Ringe des Magic Rainbow Balls wiederholt. Des Weiteren gibt es die drei Funktionen:
 * Prüfen, ob der gescannte Zustand des Magic Rainbow Balls konsistent ist
-* Lösen, zeigt einen Lösungsweg für den Magic Rainbow Balls, hierbei wird immer die Farbe der Kugel benannt und darauf folgend von welchem Ring zu welchem Ring diese verschoben werden soll<br>
+* Lösen, zeigt einen Lösungsweg für den Magic Rainbow Balls, hierbei wird immer die Farbe der Kugel benannt und darauffolgend von welchem Ring zu welchem Ring diese verschoben werden soll<br>
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
 * Exportieren, den Zustand als JSON-String in die Zwischenablage kopieren, um ihn mit unserem [Blender Skripten als 3D-Modell darzustellen](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender-benutzen)<br>
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
 <br>
 
-**Achtung:** Manchmal denkt man, dass man alle Farben richtig erkannt hat, aber es ist sehr einfach z.B. hellblau und cyan oder rot und pink zu verwechseln, selbst bei geeigneten Lichtverhältnissen. Falls das Modell nicht konsistent ist, nachdem alle Ringe erkannt und gesperrt wurden, empfehlen wir alle Ringe mit einem langen Druck durchzugehen, und zu überprüfen ob die aktuelle Farbe richtig gesetzt ist. Wenn das Modell konsistent ist wird das lösen sicher funktionieren.
+**Achtung:** Manchmal denkt man, dass man alle Farben richtig erkannt hat, aber es ist sehr einfach z.B. hellblau und cyan oder rot und pink zu verwechseln, selbst bei geeigneten Lichtverhältnissen. Falls das Modell nicht konsistent ist, nachdem alle Ringe erkannt und gesperrt wurden, empfehlen wir alle Ringe mit einem langen Druck durchzugehen, und zu überprüfen ob die aktuelle Farbe richtig gesetzt ist. Wenn das Modell konsistent ist wird das Lösen sicher funktionieren.
 <br>
 <br>
 <img src="https://github.com/RFeuerhack/GKI_Abschlussprojekt/blob/master/wiki/images/balldetected.jpg" width="200"/>
