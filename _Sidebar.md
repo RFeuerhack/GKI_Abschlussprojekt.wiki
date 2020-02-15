@@ -7,7 +7,7 @@
 
 * [App installieren](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/App-installieren)
 * [App benutzen](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/App-benutzen)
-* [Blender](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender)
+* [Blender benutzen](https://github.com/RFeuerhack/GKI_Abschlussprojekt/wiki/Blender-benutzen)
 
 # Aufgaben
 
