@@ -17,9 +17,9 @@ Als nächstes gibt es die Möglichkeit den Zustand eines Rubik's Cubes zu erfass
 
 # Ball State Detection
 
-Bei der letzten Anwendung der App geht es um die Erfassung des Zustands eines Magic Rainbow Balls. Hier sucht der Nutzer sich einen Ring aus, welchen er erkennen möchte, diesen drückt er in der Ringauswahl. Sobald der gewünschte Ring entsperrt ist, kann der Nutzer den jeweiligen Ring vor die Kamera halten und den entsperrten Ring wieder sperren, sobald die Ballfarbe erkannt wurde. Falls die Ballfarbe nicht richtig erkannt wird, kann man den Ring gedrückt halten und die aktuell erkannte Farbe zu überprüfen oder manuell die Farbe wählen. Dieses Verfahren wird für alle Ringe des Magic Rainbow Balls wiederholt. Des Weiteren gibt es die drei Funktionen:
+Bei der letzten Anwendung der App geht es um die Erfassung des Zustands eines Magic Rainbow Balls. Hier sucht der Nutzer sich einen Ring aus, welchen er erkennen möchte, diesen drückt er in der Ringauswahl. Sobald der gewünschte Ring entsperrt ist, kann der Nutzer den jeweiligen Ring vor die Kamera halten und den entsperrten Ring wieder sperren, sobald die Ballfarbe erkannt wurde. Falls Probleme entstehen, kann man den Ring gedrückt halten und die aktuell erkannte Farbe zu überprüfen oder manuell die Farbe wählen. Dieses Verfahren wird für alle Ringe des Magic Rainbow Balls wiederholt. Des Weiteren gibt es die drei Funktionen:
 * Prüfen, ob der gescannte Zustand des Magic Rainbow Balls konsistent ist
-* Lösen, zeigt einen Lösungsweg für den Magic Rainbow Balls<br>
+* Lösen, zeigt einen Lösungsweg für den Magic Rainbow Balls, hierbei wird immer die Farbe der Kugel benannt und darauf folgend von welchem Ring zu welchem Ring diese verschoben werden soll<br>
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
 * Exportieren, den Zustand als JSON-String in die Zwischenablage kopieren, um ihn mit unserem Blender Skripten als 3D-Modell darzustellen<br>
 **!geht nur wenn der aktuelle Zustand konsistent ist!**
